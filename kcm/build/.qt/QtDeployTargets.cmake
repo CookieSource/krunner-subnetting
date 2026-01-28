@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_kcm_krunner_subnetting_FILE /home/alice/Documents/GitHub/krunner/subnetting/kcm/build/bin/kf6/krunner/kcms/kcm_krunner_subnetting.so)
+set(__QT_DEPLOY_TARGET_kcm_krunner_subnetting_TYPE MODULE_LIBRARY)

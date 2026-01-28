@@ -1,0 +1,6 @@
+# Hashes of file build rules.
+995a80f6275f54b3185c5949b79fe858 CMakeFiles/fetch-translations
+44361656cb9f55c23b7e145251b71f6b CMakeFiles/kcm_krunner_subnetting_autogen
+3944938a6241ed96009232c7885e3309 CMakeFiles/uninstall
+bb6aa091d709255c3e71afb324339a75 kcm_krunner_subnetting_autogen/timestamp
+7a5af01def5052f6037ea7eb3f48404e releaseme

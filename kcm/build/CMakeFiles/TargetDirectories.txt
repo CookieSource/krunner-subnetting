@@ -1,0 +1,12 @@
+/home/alice/Documents/GitHub/krunner/subnetting/kcm/build/CMakeFiles/uninstall.dir
+/home/alice/Documents/GitHub/krunner/subnetting/kcm/build/CMakeFiles/fetch-translations.dir
+/home/alice/Documents/GitHub/krunner/subnetting/kcm/build/CMakeFiles/kcm_krunner_subnetting.dir
+/home/alice/Documents/GitHub/krunner/subnetting/kcm/build/CMakeFiles/test.dir
+/home/alice/Documents/GitHub/krunner/subnetting/kcm/build/CMakeFiles/edit_cache.dir
+/home/alice/Documents/GitHub/krunner/subnetting/kcm/build/CMakeFiles/rebuild_cache.dir
+/home/alice/Documents/GitHub/krunner/subnetting/kcm/build/CMakeFiles/list_install_components.dir
+/home/alice/Documents/GitHub/krunner/subnetting/kcm/build/CMakeFiles/install.dir
+/home/alice/Documents/GitHub/krunner/subnetting/kcm/build/CMakeFiles/install/local.dir
+/home/alice/Documents/GitHub/krunner/subnetting/kcm/build/CMakeFiles/install/strip.dir
+/home/alice/Documents/GitHub/krunner/subnetting/kcm/build/CMakeFiles/kcm_krunner_subnetting_autogen_timestamp_deps.dir
+/home/alice/Documents/GitHub/krunner/subnetting/kcm/build/CMakeFiles/kcm_krunner_subnetting_autogen.dir

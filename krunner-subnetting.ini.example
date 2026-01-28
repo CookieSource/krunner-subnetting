@@ -1,0 +1,3 @@
+[subnetting]
+# Keyword used to trigger the runner (e.g. "subnet").
+keyword = subnet

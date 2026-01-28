@@ -1,0 +1,19 @@
+[Desktop Entry]
+Name=Subnetting
+Comment=Calculate subnet details from an IPv4 address and mask
+Type=Service
+Icon=network-wired
+X-KDE-ServiceTypes=Plasma/Runner
+X-KDE-PluginInfo-Name=subnetting
+X-KDE-PluginInfo-Version=1.0
+X-KDE-PluginInfo-License=MIT
+X-KDE-PluginInfo-EnabledByDefault=true
+X-KDE-ConfigModule=kf6/krunner/kcms/kcm_krunner_subnetting
+X-Plasma-API=DBus2
+X-Plasma-DBusRunner-Service=org.kde.krunner.subnetting
+X-Plasma-DBusRunner-Path=/SubnettingRunner
+X-Plasma-Request-Actions-Once=true
+X-Plasma-Runner-Min-Letter-Count=1
+X-Runner-DefaultTriggerWords=subnet
+X-Plasma-Runner-Syntaxes=:q:
+X-Plasma-Runner-Syntax-Descriptions=Subnet calculations for :q:

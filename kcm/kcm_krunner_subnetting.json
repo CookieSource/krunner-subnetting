@@ -1,0 +1,9 @@
+{
+  "KPlugin": {
+    "Id": "kcm_krunner_subnetting",
+    "Name": "Subnetting Runner",
+    "Description": "Configure trigger words for the subnetting runner",
+    "Version": "1.0",
+    "License": "MIT"
+  }
+}
